@@ -1,56 +1,56 @@
 [
   {
     "id": 1,
-    "title": "Mastering Semantic HTML5",
-    "category": "HTML",
-    "author": "Akash",
+    "title": "Building Multi-Tenant RBAC with Next.js 15 & JWT",
+    "category": "Security",
+    "author": "Akash Kumar",
     "date": "2026-12-10",
-    "readTime": "4 min read",
-    "excerpt": "Why semantic tags like header, main, article, and footer improve accessibility and SEO."
+    "readTime": "5 min read",
+    "excerpt": "How Cadence implements 6-digit OTP + HS256 JWT authentication, sliding-window rate limiting, and server-side RBAC."
   },
   {
     "id": 2,
-    "title": "CSS Grid vs Flexbox: When to Use Which",
-    "category": "CSS",
-    "author": "Akash",
+    "title": "Preventing Double-Bookings with Prisma Transactions",
+    "category": "Backend",
+    "author": "Akash Kumar",
     "date": "2026-12-12",
-    "readTime": "5 min read",
-    "excerpt": "A practical guide to 1D layouts with Flexbox and 2D layouts with CSS Grid."
+    "readTime": "4 min read",
+    "excerpt": "Using prisma.$transaction to intersect working hours and approved leave with 409 Conflict handling."
   },
   {
     "id": 3,
-    "title": "Modern JavaScript ES6+ Features",
-    "category": "JavaScript",
-    "author": "Akash",
+    "title": "Geospatial Technician Matching with Leaflet & Haversine",
+    "category": "Full-Stack",
+    "author": "Akash Kumar",
     "date": "2026-12-15",
     "readTime": "6 min read",
-    "excerpt": "Destructuring, spread operators, arrow functions, and template literals explained."
+    "excerpt": "How FixGrid pairs browser GPS and an interactive Leaflet map with a RAG diagnosis pipeline."
   },
   {
     "id": 4,
-    "title": "Understanding React Props and State",
-    "category": "React",
-    "author": "Akash",
+    "title": "Idempotent Escrow & HMAC-SHA256 Payment Webhooks",
+    "category": "Security",
+    "author": "Akash Kumar",
     "date": "2026-12-18",
     "readTime": "5 min read",
-    "excerpt": "How data flows in React components and when to lift state up."
+    "excerpt": "Securing hyperlocal service payments with SQLite WAL mode, signed webhooks, and 4-digit OTP completion."
   },
   {
     "id": 5,
-    "title": "Building Reusable UI Components",
+    "title": "Designing a Dual-Mode Student OS in the MERN Stack",
     "category": "React",
-    "author": "Akash",
+    "author": "Akash Kumar",
     "date": "2026-12-20",
     "readTime": "4 min read",
-    "excerpt": "Patterns for designing clean, composable Button, Card, and Form components."
+    "excerpt": "Separating an Academic ERP from a gamified Pomodoro Focus Arena with modular state synchronization."
   },
   {
     "id": 6,
-    "title": "Responsive Design Breakpoints Made Simple",
-    "category": "CSS",
-    "author": "Akash",
+    "title": "Automated Testing & CI/CD with Vitest and GitHub Actions",
+    "category": "DevOps",
+    "author": "Akash Kumar",
     "date": "2026-12-22",
     "readTime": "3 min read",
-    "excerpt": "Using clamp(), auto-fit, and media queries for mobile-first web apps."
+    "excerpt": "Setting up fast unit/integration checks with Vitest, Zod validation, and Dockerized deployments."
   }
 ]

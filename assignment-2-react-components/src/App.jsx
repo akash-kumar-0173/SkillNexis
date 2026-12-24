@@ -8,21 +8,24 @@ import Form from './components/Form';
 const INITIAL_ITEMS = [
   {
     id: 1,
-    title: 'Header Component',
-    category: 'UI',
-    description: 'Displays the app title, subtitle, and dynamic item count via props.',
+    title: 'Cadence — Multi-Tenant Workforce OS',
+    category: 'Next.js & Prisma',
+    description:
+      'HRMS-lite platform with 6-digit OTP + HS256 JWT auth, server-side RBAC, and transactional scheduling.',
   },
   {
     id: 2,
-    title: 'Card Component',
-    category: 'Frontend',
-    description: 'Reusable container for structured content with optional action buttons.',
+    title: 'FixGrid — AI Service Dispatch & Escrow',
+    category: 'RAG & Geospatial',
+    description:
+      'Hyperlocal service marketplace with OpenAI RAG diagnosis, Leaflet GPS matching, and HMAC-SHA256 escrow.',
   },
   {
     id: 3,
-    title: 'Form Component',
-    category: 'State',
-    description: 'Controlled form using React state to add new cards dynamically.',
+    title: 'StudyFlow — Dual-Mode Student OS',
+    category: 'MERN Stack',
+    description:
+      'Academic ERP paired with a gamified Personal OS featuring Pomodoro Focus Arena and XP streaks.',
   },
 ];
 
@@ -40,7 +43,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <Header
-        title="React Components Practice"
+        title="Akash Kumar — React Components Practice"
         subtitle="5 Reusable Components: Header, Footer, Card, Button, Form"
         itemCount={items.length}
       />
@@ -66,7 +69,7 @@ export default function App() {
         </section>
       </main>
 
-      <Footer author="Akash" year={2026} />
+      <Footer author="Akash Kumar" year={2026} />
     </div>
   );
 }
