@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Mastering Semantic HTML5",
+    "category": "HTML",
+    "author": "Akash",
+    "date": "2026-12-10",
+    "readTime": "4 min read",
+    "excerpt": "Why semantic tags like header, main, article, and footer improve accessibility and SEO."
+  },
+  {
+    "id": 2,
+    "title": "CSS Grid vs Flexbox: When to Use Which",
+    "category": "CSS",
+    "author": "Akash",
+    "date": "2026-12-12",
+    "readTime": "5 min read",
+    "excerpt": "A practical guide to 1D layouts with Flexbox and 2D layouts with CSS Grid."
+  },
+  {
+    "id": 3,
+    "title": "Modern JavaScript ES6+ Features",
+    "category": "JavaScript",
+    "author": "Akash",
+    "date": "2026-12-15",
+    "readTime": "6 min read",
+    "excerpt": "Destructuring, spread operators, arrow functions, and template literals explained."
+  },
+  {
+    "id": 4,
+    "title": "Understanding React Props and State",
+    "category": "React",
+    "author": "Akash",
+    "date": "2026-12-18",
+    "readTime": "5 min read",
+    "excerpt": "How data flows in React components and when to lift state up."
+  },
+  {
+    "id": 5,
+    "title": "Building Reusable UI Components",
+    "category": "React",
+    "author": "Akash",
+    "date": "2026-12-20",
+    "readTime": "4 min read",
+    "excerpt": "Patterns for designing clean, composable Button, Card, and Form components."
+  },
+  {
+    "id": 6,
+    "title": "Responsive Design Breakpoints Made Simple",
+    "category": "CSS",
+    "author": "Akash",
+    "date": "2026-12-22",
+    "readTime": "3 min read",
+    "excerpt": "Using clamp(), auto-fit, and media queries for mobile-first web apps."
+  }
+]

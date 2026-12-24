@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash | Full Stack Web Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#about" class="logo">Akash<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About / Hero Section -->
+    <section id="about" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Full Stack Web Developer (MERN)</p>
+          <h1>Hi, I'm Akash. I build clean, responsive web applications.</h1>
+          <p class="lead">
+            Passionate about crafting accessible HTML5 &amp; CSS3 interfaces, modern JavaScript (ES6+),
+            and scalable React.js frontends. Currently mastering the MERN stack.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Core Skills</h3>
+          <ul class="skill-tags">
+            <li>HTML5</li>
+            <li>CSS3 / Flexbox / Grid</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React.js</li>
+            <li>Node.js &amp; Express</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+          <article class="card">
+            <span class="badge">2026 – Present</span>
+            <h3>Full Stack Web Development (MERN)</h3>
+            <p class="muted">SkillNexis Bootcamp</p>
+            <p>
+              Hands-on training in semantic HTML5, responsive CSS3, ES6+ JavaScript,
+              React.js components, Node.js, Express, and MongoDB.
+            </p>
+          </article>
+          <article class="card">
+            <span class="badge">2022 – 2026</span>
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="muted">University of Technology</p>
+            <p>
+              Focused on data structures, algorithms, web technologies, and software engineering principles.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              A responsive single-page portfolio built with semantic HTML5, CSS Grid, and Flexbox.
+            </p>
+            <div class="tech-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Responsive</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3>React Components Library</h3>
+            <p>
+              Five reusable React components (Header, Footer, Card, Button, Form) with dynamic props and state.
+            </p>
+            <div class="tech-list">
+              <span>React.js</span>
+              <span>Props &amp; State</span>
+              <span>CSS</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3>React Blog UI</h3>
+            <p>
+              Interactive blog layout rendering post cards from a JSON dataset with live search and category filters.
+            </p>
+            <div class="tech-list">
+              <span>React.js</span>
+              <span>JSON</span>
+              <span>Search &amp; Filter</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-wrap">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p class="lead">
+            Have a project in mind or want to collaborate? Send a message below.
+          </p>
+        </div>
+        <form class="contact-form card" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Akash. Built for SkillNexis Week 1 Assignment.</p>
+    </div>
+  </footer>
+</body>
+</html>
